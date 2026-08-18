@@ -1,3 +1,5 @@
+
+
 # PTCG 神包好友連點器 (PTCG Friend Clicker for God Packs)
 
 **搶神包加不到好友很痛苦嗎？** 😩  
@@ -24,7 +26,7 @@
 
 2. **進入目錄**：  
    ```bash
-   cd ptcg-friend-clicker
+   cd ptcg_friend_clicker
    ```  
 
 3. **安裝依賴項**：  
@@ -131,4 +133,3 @@
 ---  
 
 讓這款工具幫助你，從此不再錯過神包的機會！🎉
-
